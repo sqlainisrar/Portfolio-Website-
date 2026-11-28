@@ -1,0 +1,561 @@
+/* =========================
+   STUDENT PORTFOLIO STYLES
+   CSS selector examples are commented by type.
+   ========================= */
+
+/* Universal selector */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+/* Element selector */
+body {
+    font-family: Arial, Helvetica, sans-serif;
+    color: #202a35;
+    background: #fbfaf7;
+    line-height: 1.7;
+}
+
+/* Grouping selector */
+h1, h2, h3, p, li {
+    line-height: 1.6;
+}
+
+h1, h2, h3 {
+    color: #142b3b;
+}
+
+/* .navbar: styles the top navigation bar. */
+.navbar {
+    position: sticky;
+    top: 0;
+    z-index: 10;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 24px;
+    padding: 18px 8%;
+    background: rgba(20, 43, 59, 0.97);
+}
+
+/* .logo: styles the portfolio name in the navigation. */
+.logo {
+    color: #ffffff;
+    text-decoration: none;
+    font-size: 1.25rem;
+    font-weight: 800;
+    letter-spacing: 0.3px;
+}
+
+/* .nav-links: arranges the navigation links in a row. */
+.nav-links {
+    display: flex;
+    align-items: center;
+    gap: 22px;
+    list-style: none;
+}
+
+/* Navigation list items: positioning for the dropdown. */
+.nav-links li {
+    position: relative;
+}
+
+/* Navigation links: color, font, and hover transition. */
+.nav-links a {
+    color: #f5f5f2;
+    text-decoration: none;
+    font-size: 0.94rem;
+    transition: color 0.25s ease;
+}
+
+/* Pseudo-class selector: hover */
+.nav-links a:hover {
+    color: #f2b880;
+}
+
+/* Pseudo-class selector: active */
+.nav-links a:active {
+    color: #ffcf8a;
+}
+
+/* Pseudo-class selector: visited */
+.nav-links a:visited {
+    color: #d8d9e8;
+}
+
+/* .dropdown-menu: hidden submenu shown when the parent is hovered. */
+.dropdown-menu {
+    display: none;
+    position: absolute;
+    top: 100%;
+    left: 0;
+    min-width: 180px;
+    padding: 10px;
+    background: #142b3b;
+    list-style: none;
+    border-radius: 10px;
+    box-shadow: 0 12px 25px rgba(0, 0, 0, 0.18);
+}
+
+.dropdown:hover .dropdown-menu {
+    display: block;
+}
+
+/* Submenu items: spacing inside the dropdown. */
+.dropdown-menu li {
+    padding: 7px 5px;
+}
+
+/* #home: styles the header using its ID. */
+#home {
+    background: linear-gradient(135deg, #142b3b 0%, #284c5c 60%, #47716f 100%);
+    color: #ffffff;
+}
+
+/* .hero: layout and spacing for the welcome content. */
+.hero {
+    min-height: 390px;
+    padding: 90px 8% 100px;
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    justify-content: center;
+}
+
+/* .hero h1: main heading inside the welcome section. */
+.hero h1 {
+    margin: 12px 0;
+    color: #ffffff;
+    font-size: clamp(2.3rem, 5vw, 4.2rem);
+    letter-spacing: -1.5px;
+}
+
+/* .hero h1 span: accent color for the name. */
+.hero h1 span {
+    color: #f2b880;
+}
+
+/* .hero p: text inside the welcome section. */
+.hero p {
+    color: #e4e9e8;
+    font-size: 1.1rem;
+}
+
+/* .eyebrow: small uppercase label above section headings. */
+.eyebrow {
+    color: #b96f3b;
+    font-size: 0.75rem;
+    font-weight: 800;
+    letter-spacing: 2px;
+    text-transform: uppercase;
+}
+
+.hero .eyebrow {
+    color: #f2b880;
+}
+
+/* .primary-button: styles the main call-to-action link. */
+.primary-button {
+    display: inline-block;
+    margin-top: 25px;
+    padding: 12px 20px;
+    color: #142b3b;
+    background: #f2b880;
+    border-radius: 7px;
+    text-decoration: none;
+    font-weight: 700;
+    transition: transform 0.25s ease, box-shadow 0.25s ease;
+}
+
+/* Hover state: lifts the main button slightly. */
+.primary-button:hover {
+    transform: translateY(-3px);
+    box-shadow: 0 8px 20px rgba(0, 0, 0, 0.2);
+}
+
+/* Descendant combinator: section paragraphs */
+section p {
+    max-width: 760px;
+}
+
+/* Child combinator: direct children of section-heading */
+.section-heading > h2 {
+    margin-top: 4px;
+    font-size: clamp(1.8rem, 3vw, 2.5rem);
+}
+
+/* Adjacent sibling combinator: p directly after h2 */
+h2 + .heading-description {
+    margin-top: 8px;
+    color: #66727b;
+}
+
+/* General sibling combinator: all p siblings after h2 */
+h2 ~ p {
+    letter-spacing: 0.1px;
+}
+
+/* .section: shared spacing for each main content section. */
+.section {
+    padding: 75px 8%;
+}
+
+/* .section-heading: spacing below each section title. */
+.section-heading {
+    margin-bottom: 28px;
+}
+
+/* .about-card: card layout for the About Me content. */
+.about-card {
+    display: flex;
+    align-items: center;
+    gap: 28px;
+    padding: 30px;
+    background: #ffffff;
+    border: 1px solid #e7e5de;
+    border-radius: 16px;
+    box-shadow: 0 10px 28px rgba(20, 43, 59, 0.06);
+}
+
+/* .avatar: circular initials badge in the About section. */
+.avatar {
+    flex: 0 0 110px;
+    width: 110px;
+    height: 110px;
+    display: grid;
+    place-items: center;
+    border-radius: 50%;
+    background: #e9c7a5;
+    color: #142b3b;
+    font-size: 2rem;
+    font-weight: 800;
+}
+
+.about-card p {
+    margin-top: 10px;
+    color: #5b6871;
+}
+
+/* .intro: emphasizes the first paragraph in About Me. */
+.intro {
+    font-weight: 600;
+}
+
+/* Pseudo-element selector: first-letter */
+.intro::first-letter {
+    color: #b96f3b;
+    font-size: 1.7em;
+    font-weight: 800;
+}
+
+/* Pseudo-element selector: first-line */
+.about-card p::first-line {
+    color: #435866;
+}
+
+/* Pseudo-element selector: before and after */
+.section-heading h2::before {
+    content: "✦ ";
+    color: #c27d4d;
+    font-size: 0.75em;
+}
+
+.section-heading h2::after {
+    content: "";
+    display: block;
+    width: 55px;
+    height: 3px;
+    margin-top: 7px;
+    background: #c27d4d;
+    border-radius: 5px;
+}
+
+/* Table styling */
+/* .table-wrap: keeps the education table inside a scrollable card. */
+.table-wrap {
+    overflow-x: auto;
+    background: #ffffff;
+    border-radius: 12px;
+    box-shadow: 0 8px 24px rgba(20, 43, 59, 0.06);
+}
+
+/* table: full-width education table. */
+table {
+    width: 100%;
+    border-collapse: collapse;
+    text-align: left;
+}
+
+th, td {
+    padding: 16px 18px;
+    border-bottom: 1px solid #e8e8e2;
+}
+
+th {
+    color: #ffffff;
+    background: #284c5c;
+}
+
+tbody tr:nth-child(odd) {
+    background: #f4f5f1;
+}
+
+/* Pseudo-class selectors: first-child and last-child */
+tbody tr td:first-child {
+    font-weight: 700;
+}
+
+tbody tr:last-child td {
+    border-bottom: none;
+}
+
+.small-note {
+    margin-top: 12px;
+    color: #78828a;
+    font-size: 0.85rem;
+}
+
+/* .tinted-section: light background for selected sections. */
+.tinted-section {
+    background: #f0f1ec;
+}
+
+/* .skills-list: responsive grid of skill items. */
+.skills-list {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+    gap: 12px;
+    list-style: none;
+}
+
+.skills-list li {
+    padding: 16px 18px;
+    background: #ffffff;
+    border: 1px solid #e4e4dc;
+    border-radius: 10px;
+    transition: transform 0.2s ease, border-color 0.2s ease;
+}
+
+/* Pseudo-class selector: nth-child */
+.skills-list li:nth-child(2n) {
+    border-left: 4px solid #c27d4d;
+}
+
+.skills-list li:hover {
+    transform: translateY(-3px);
+    border-color: #c27d4d;
+}
+
+/* .project-grid: responsive grid for project cards. */
+.project-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+    gap: 18px;
+}
+
+/* .project-card: appearance and spacing of each project. */
+.project-card {
+    padding: 25px;
+    background: #ffffff;
+    border: 1px solid #e5e3dc;
+    border-radius: 14px;
+    box-shadow: 0 8px 22px rgba(20, 43, 59, 0.05);
+    transition: transform 0.25s ease, box-shadow 0.25s ease;
+}
+
+.project-card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 14px 28px rgba(20, 43, 59, 0.12);
+}
+
+.project-number {
+    color: #b96f3b;
+    font-size: 0.8rem;
+    font-weight: 800;
+}
+
+.project-card h3 {
+    margin: 10px 0;
+}
+
+.project-card p {
+    color: #65717a;
+}
+
+.tag {
+    display: inline-block;
+    margin-top: 18px;
+    padding: 4px 10px;
+    color: #284c5c;
+    background: #e8efed;
+    border-radius: 20px;
+    font-size: 0.78rem;
+    font-weight: 700;
+}
+
+/* .gallery-grid: two-column layout for gallery pictures. */
+.gallery-grid {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 18px;
+}
+
+/* Gallery figure: card frame around each image and caption. */
+.gallery-grid figure {
+    overflow: hidden;
+    background: #ffffff;
+    border-radius: 12px;
+    box-shadow: 0 8px 22px rgba(20, 43, 59, 0.09);
+}
+
+/* Gallery images: same size and crop to keep the layout consistent. */
+.gallery-grid img {
+    display: block;
+    width: 100%;
+    height: 230px;
+    object-fit: cover;
+    transition: transform 0.35s ease;
+}
+
+/* Attribute selector: img[alt] */
+img[alt] {
+    border-bottom: 3px solid #c27d4d;
+}
+
+/* Gallery hover: gently zooms the image when hovered. */
+.gallery-grid figure:hover img {
+    transform: scale(1.04);
+}
+
+/* Gallery captions: spacing and bold text under each picture. */
+.gallery-grid figcaption {
+    padding: 12px 15px;
+    font-weight: 700;
+}
+
+/* Contact form and attribute selectors */
+/* .contact-form: stacks the contact fields vertically. */
+.contact-form {
+    max-width: 650px;
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+
+.contact-form label {
+    margin-top: 8px;
+    font-weight: 700;
+}
+
+/* Attribute selector: input[type="text"] */
+input[type="text"] {
+    border-left: 3px solid #c27d4d;
+}
+
+/* Attribute selector: input[type="email"] */
+input[type="email"] {
+    border-left: 3px solid #47716f;
+}
+
+/* Attribute selector: input[required] */
+input[required] {
+    background-color: #fffefa;
+}
+
+input, textarea {
+    width: 100%;
+    padding: 13px 14px;
+    border: 1px solid #d6d9d5;
+    border-radius: 8px;
+    font: inherit;
+}
+
+/* Pseudo-class selector: focus */
+input:focus, textarea:focus {
+    outline: 2px solid #47716f;
+    border-color: #47716f;
+}
+
+button {
+    align-self: flex-start;
+    margin-top: 12px;
+    padding: 13px 22px;
+    border: none;
+    border-radius: 8px;
+    background: #142b3b;
+    color: #ffffff;
+    font: inherit;
+    font-weight: 700;
+    cursor: pointer;
+    transition: background 0.25s ease, transform 0.25s ease;
+}
+
+button:hover {
+    background: #47716f;
+    transform: translateY(-2px);
+}
+
+button:active {
+    transform: translateY(0);
+}
+
+/* Attribute selector: links that open in a new tab */
+a[target="_blank"] {
+    text-decoration: underline;
+}
+
+/* .footer: styles the bottom area of the website. */
+.footer {
+    padding: 25px 8%;
+    color: #e4e9e8;
+    background: #142b3b;
+    text-align: center;
+}
+
+.footer p {
+    font-size: 0.88rem;
+}
+
+/* Pseudo-element selector: selected text */
+::selection {
+    color: #142b3b;
+    background: #f2b880;
+}
+
+/* Responsive layout */
+/* Responsive rules: adjust navigation, cards, and gallery on small screens. */
+@media (max-width: 700px) {
+    .navbar {
+        align-items: flex-start;
+        flex-direction: column;
+    }
+
+    .nav-links {
+        flex-wrap: wrap;
+        gap: 12px 18px;
+    }
+
+    .hero {
+        padding-top: 65px;
+    }
+
+    .section {
+        padding: 55px 6%;
+    }
+
+    .about-card {
+        align-items: flex-start;
+        flex-direction: column;
+        padding: 22px;
+    }
+
+    .gallery-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .gallery-grid img {
+        height: 210px;
+    }
+}

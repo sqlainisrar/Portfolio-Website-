@@ -1,0 +1,154 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Student Portfolio | Sqlain Israr</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- Header: navigation and welcome section -->
+    <header id="home">
+        <nav class="navbar">
+            <a class="logo" href="#home">Sqlain Israr</a>
+            <ul class="nav-links">
+                <li><a href="#about">About</a></li>
+                <li class="dropdown">
+                    <a href="#education">Education ▾</a>
+                    <ul class="dropdown-menu">
+                        <li><a href="#education">Education Details</a></li>
+                        <li><a href="#skills">My Skills</a></li>
+                        <li><a href="#projects">My Projects</a></li>
+                    </ul>
+                </li>
+                <li><a href="#gallery">Gallery</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+        </nav>
+        <section class="hero">
+            <p class="eyebrow">STUDENT PORTFOLIO</p>
+            <h1>Hi, I'm <span>Sqlain Israr</span></h1>
+            <p>BS Software Engineering Student</p>
+            <a class="primary-button" href="#about">Explore My Portfolio</a>
+        </section>
+    </header>
+
+    <main>
+        <!-- About section -->
+        <section id="about" class="section about-section">
+            <div class="section-heading">
+                <p class="eyebrow">GET TO KNOW ME</p>
+                <h2>About Me</h2>
+            </div>
+            <div class="about-card">
+                <div class="avatar" aria-label="Student initials">SI</div>
+                <div>
+                    <h3>A little about me</h3>
+                    <p class="intro">My name is Sqlain Israr. I am a BS Software Engineering student at the National University of Modern Languages (NUML), Islamabad. I am interested in learning programming, web development, and modern software technologies.</p>
+                    <p>I enjoy improving my skills, solving problems, and building useful projects. My goal is to become a skilled software developer and create simple, helpful digital solutions.</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- Education table -->
+        <section id="education" class="section">
+            <div class="section-heading">
+                <p class="eyebrow">MY LEARNING JOURNEY</p>
+                <h2>Education</h2>
+            </div>
+            <div class="table-wrap">
+                <table>
+                    <thead>
+                        <tr><th>Program / Level</th><th>Institute</th><th>Year / Status</th></tr>
+                    </thead>
+                    <tbody>
+                        <tr><td>BS Software Engineering</td><td>NUML, Islamabad</td><td>Currently Studying</td></tr>
+                        <tr><td>Intermediate</td><td>IMCB F-8/4, Islamabad</td><td>2022 - 2024</td></tr>
+                        <tr><td>Matric</td><td>FG School, RA Bazar, Rawalpindi</td><td>2020 - 2022</td></tr>
+                    </tbody>
+                </table>
+            </div>
+        </section>
+
+        <!-- Skills list -->
+        <section id="skills" class="section tinted-section">
+            <div class="section-heading">
+                <p class="eyebrow">WHAT I'M LEARNING</p>
+                <h2>My Skills</h2>
+            </div>
+            <ul class="skills-list">
+                <li>HTML</li><li>CSS</li><li>C++ Programming</li>
+                <li>Problem Solving</li><li>Teamwork</li><li>Communication</li>
+                <li>Basic Software Development</li>
+            </ul>
+        </section>
+
+        <!-- Projects -->
+        <section id="projects" class="section">
+            <div class="section-heading">
+                <p class="eyebrow">PRACTICE & BUILD</p>
+                <h2>My Projects</h2>
+            </div>
+            <div class="project-grid">
+                <article class="project-card">
+                    <span class="project-number">01</span>
+                    <h3>Student Profile Website</h3>
+                    <p>A personal website made with HTML and CSS to present my profile, education, skills, and contact details.</p>
+                    <span class="tag">HTML + CSS</span>
+                </article>
+                <article class="project-card">
+                    <span class="project-number">02</span>
+                    <h3>Basic C++ Program</h3>
+                    <p>A beginner C++ program made to practise variables, conditions, loops, and problem solving.</p>
+                    <span class="tag">C++</span>
+                </article>
+                <article class="project-card">
+                    <span class="project-number">03</span>
+                    <h3>UML and Figma Design</h3>
+                    <p>Used UML to plan and model software, and Figma to create simple design layouts.</p>
+                    <span class="tag">UML + Figma</span>
+                </article>
+            </div>
+        </section>
+
+        <!-- Image gallery: the pictures are stored in the images folder -->
+        <section id="gallery" class="section tinted-section">
+            <div class="section-heading">
+                <p class="eyebrow">VISUAL MOMENTS</p>
+                <h2>Image Gallery</h2>
+                <p class="heading-description">A small gallery of study, technology, and creative inspiration.</p>
+            </div>
+            <div class="gallery-grid">
+                <figure><img src="images/gallery-1.jpg" alt="Web Development"><figcaption>Web Development</figcaption></figure>
+                <figure><img src="images/gallery-2.jpg" alt="Learning Every Day"><figcaption>Learning Every Day</figcaption></figure>
+                <figure><img src="images/gallery-3.jpg" alt="Creative Technology"><figcaption>Creative Technology</figcaption></figure>
+                <figure><img src="images/gallery-4.jpg" alt="My Workspace"><figcaption>My Workspace</figcaption></figure>
+            </div>
+        </section>
+
+        <!-- Contact form -->
+        <section id="contact" class="section">
+            <div class="section-heading">
+                <p class="eyebrow">LET'S CONNECT</p>
+                <h2>Contact Me</h2>
+                <p class="heading-description">Have a question or a project idea? Send me a message.</p>
+            </div>
+            <form class="contact-form" action="#" method="post">
+                <label for="name">Your Name</label>
+                <input type="text" id="name" name="name" placeholder="Enter your name" required>
+                <label for="email">Email Address</label>
+                <input type="email" id="email" name="email" placeholder="Enter your email" required>
+                <label for="message">Your Message</label>
+                <textarea id="message" name="message" rows="5" placeholder="Write your message here..." required></textarea>
+                <button type="submit">Send Message</button>
+            </form>
+        </section>
+    </main>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <p>© 2026 Sqlain Israr | Student Portfolio</p>
+        <p>Designed with HTML and CSS</p>
+    </footer>
+</body>
+</html>
